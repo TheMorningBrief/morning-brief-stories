@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:07:00-06:00",
+  "updated": "2026-12-29T22:50:15-06:00",
   "stories": [
     {
       "id": "2026-12-29-talk-way-of-lights",
@@ -11,6 +11,114 @@
       "town": "",
       "first": "2026-12-29",
       "last": "2026-12-31"
+    },
+    {
+      "id": "2026-12-29-score-blues",
+      "kind": "score",
+      "title": "Avalanche 5, Blues 3",
+      "body": "NHL hockey, final in Denver.",
+      "source": "StatMuse",
+      "link": "https://www.statmuse.com/nhl/game/12-29-2026-stl-at-col-71125",
+      "town": "",
+      "place": "Denver, CO",
+      "first": "2026-12-29",
+      "last": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-score-illinois-men",
+      "kind": "score",
+      "title": "Illinois 99, Seattle 76",
+      "body": "Men's college basketball, final.",
+      "source": "Illinois Athletics",
+      "link": "https://fightingillini.com/news/2026/12/30/mens-basketball-no-1-illinois-extends-win-streak-in-99-76-victory-over-seattle",
+      "town": "",
+      "place": "Champaign, IL",
+      "first": "2026-12-29",
+      "last": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-score-illinois-women",
+      "kind": "score",
+      "title": "Iowa 85, Illinois 61",
+      "body": "Women's college basketball, final. It was the first loss of the season for Illinois.",
+      "source": "Illinois Athletics",
+      "link": "https://fightingillini.com/news/2026/12/29/womens-basketball-19-fighting-illini-fall-for-first-time-in-2026-27-come-up-short-against-8-iowa-to-snap-13-game-winning-streak",
+      "town": "",
+      "place": "Champaign, IL",
+      "first": "2026-12-29",
+      "last": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-score-principia-ofallon",
+      "kind": "score",
+      "title": "Principia 76, O'Fallon 35",
+      "body": "Boys high school basketball, Collinsville Prairie Farms Holiday Classic, final.",
+      "source": "Collinsville Holiday Classic",
+      "link": "https://www.collinsvilleholidayclassic.org/",
+      "town": "",
+      "place": "Collinsville, IL",
+      "first": "2026-12-29",
+      "last": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-score-edwardsville-micds",
+      "kind": "score",
+      "title": "Edwardsville 55, MICDS 49",
+      "body": "Boys high school basketball, Don Maurer Holiday Invitational, final.",
+      "source": "MSHSAA",
+      "link": "https://www.mshsaa.org/activities/Scoreboard.aspx?alg=5&date=12292026",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2026-12-29",
+      "last": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-score-clayton-cbc",
+      "kind": "score",
+      "title": "Clayton 70, CBC 62",
+      "body": "Boys high school basketball, Don Maurer Holiday Invitational, final.",
+      "source": "MSHSAA",
+      "link": "https://www.mshsaa.org/activities/Scoreboard.aspx?alg=5&date=12292026",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2026-12-29",
+      "last": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-handy-trash-pickup",
+      "kind": "handy",
+      "title": "St. Louis city trash pickup drops to once a week for now",
+      "body": "Keep roll carts at the curb until they're emptied, since crews may come on a different day. The city expects normal pickup the week of January 11.",
+      "source": "First Alert 4",
+      "link": "https://www.firstalert4.com/2026/12/30/st-louis-trash-pickup-temporarily-reduced-once-week/",
+      "town": "St. Louis",
+      "place": "St. Louis, MO",
+      "first": "2026-12-29",
+      "last": "2027-01-10"
+    },
+    {
+      "id": "2026-12-29-hard-fugitive-operation",
+      "kind": "hard",
+      "title": "Two missing children found safe in Metro East fugitive operation",
+      "body": "Authorities reported 121 arrests over two weeks, mostly around East St. Louis. An arrest is not a conviction.",
+      "source": "First Alert 4",
+      "link": "https://www.firstalert4.com/2026/12/29/two-missing-children-found-safe-during-southern-illinois-fugitive-operation/",
+      "town": "",
+      "place": "East St. Louis, IL",
+      "first": "2026-12-29",
+      "last": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-world-cuba-un",
+      "kind": "world",
+      "title": "UN Security Council meets on U.S. strikes in Cuba, takes no action",
+      "body": "The president said Monday's strikes targeted a missile and drone program that threatened the U.S.; Cuba denies having such weapons. Several council members said the strikes broke international law.",
+      "source": "PBS NewsHour / AP",
+      "link": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+      "town": "",
+      "place": "Havana, Cuba",
+      "first": "2026-12-29",
+      "last": "2026-12-30"
     }
   ]
 }

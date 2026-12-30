@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:24:05-06:00",
+  "updated": "2026-12-30T11:42:38-06:00",
   "stories": [
     {
       "id": "2026-12-29-talk-way-of-lights",
@@ -265,6 +265,18 @@
       "last": "2026-12-31"
     },
     {
+      "id": "2026-12-30-world-prisoner-swap",
+      "kind": "world",
+      "title": "Russia and Ukraine swap hundreds of prisoners before New Year's truce",
+      "body": "Each side sent home 350 people Wednesday, with a total of 700 each expected this week. A 48-hour pause in fighting is planned over New Year's, and the U.S. helped arrange the swap.",
+      "source": "LBC",
+      "link": "https://www.lbc.co.uk/article/kyiv-moscow-prisoner-exchange-ceasefire-5Hjdq82_2/",
+      "town": "",
+      "place": "",
+      "first": "2026-12-30",
+      "last": "2026-12-31"
+    },
+    {
       "id": "2026-12-30-hard-university-city",
       "kind": "hard",
       "title": "Two brothers charged after fatal shooting in University City",
@@ -285,6 +297,18 @@
       "link": "https://www.firstalert4.com/2026/12/29/berkeley-police-asking-help-search-suspect-deadly-i-70-shooting/",
       "town": "",
       "place": "Berkeley, MO",
+      "first": "2026-12-30",
+      "last": "2026-12-31"
+    },
+    {
+      "id": "2026-12-30-hard-alton-shooting",
+      "kind": "hard",
+      "title": "Boy airlifted to hospital after shooting at Alton apartments",
+      "body": "It happened Tuesday evening in the 1100 block of Washington Avenue. Police say it was not random and those involved knew each other. Tips: 618-463-3505, ext. 631.",
+      "source": "RiverBender",
+      "link": "https://www.riverbender.com/news/details/juvenile-hospitalized-after-shooting-at-alton-apartment-complex-99411.cfm",
+      "town": "",
+      "place": "Alton, IL",
       "first": "2026-12-30",
       "last": "2026-12-31"
     }

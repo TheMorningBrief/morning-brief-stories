@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:55:19-06:00",
+  "updated": "2026-12-31T11:42:19-06:00",
   "stories": [
     {
       "id": "2026-12-31-good-cherokee-street",
@@ -217,6 +217,18 @@
       "last": "2027-01-01"
     },
     {
+      "id": "2026-12-31-world-prisoners-home",
+      "kind": "world",
+      "title": "Russia and Ukraine free more prisoners as a New Year's truce begins",
+      "body": "Each side sent home 350 prisoners Wednesday and 350 more Thursday. The 48-hour truce appeared to be holding early Thursday, though Russia accuses Ukraine of violations.",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+      "town": "",
+      "place": "",
+      "first": "2026-12-31",
+      "last": "2027-01-01"
+    },
+    {
       "id": "2026-12-30-hard-alton-shooting",
       "kind": "hard",
       "title": "Boy airlifted to hospital after shooting at Alton apartments",
@@ -227,6 +239,18 @@
       "place": "Alton, IL",
       "first": "2026-12-30",
       "last": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-hard-glasgow-village",
+      "kind": "hard",
+      "title": "Man charged with murder in Glasgow Village shooting",
+      "body": "The shooting was December 19 near Cameron and Estridge roads. A 20-year-old St. Louis man is being held on a $1 million cash-only bond. A charge is not a conviction.",
+      "source": "RiverBender",
+      "link": "https://riverbender.com/news/details/man-charged-in-glasgow-village-fatal-shooting-99447.cfm",
+      "town": "",
+      "place": "St. Louis County, MO",
+      "first": "2026-12-31",
+      "last": "2027-01-01"
     }
   ]
 }

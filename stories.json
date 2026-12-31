@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-31T04:23:47-06:00",
+  "updated": "2026-12-31T06:46:24-06:00",
   "stories": [
-    {
-      "id": "2026-12-31-good-library-backpacks",
-      "kind": "good",
-      "title": "O'Fallon library lends learning backpacks for kids",
-      "body": "Each kit is packed with books, toys and games on a theme, from nature to folk tales to potty training. All you need is a library card.",
-      "source": "First Alert 4",
-      "link": "https://www.firstalert4.com/2026/12/30/ofallon-public-library-offers-backpack-learning-kits-children/",
-      "town": "",
-      "place": "O'Fallon, IL",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
     {
       "id": "2026-12-31-good-cherokee-street",
       "kind": "good",
@@ -36,18 +24,6 @@
       "place": "Wildwood, MO",
       "first": "2026-12-31",
       "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-29-handy-trash-pickup",
-      "kind": "handy",
-      "title": "St. Louis city trash pickup drops to once a week for now",
-      "body": "Keep roll carts at the curb until they're emptied, since crews may come on a different day. The city expects normal pickup the week of January 11.",
-      "source": "First Alert 4",
-      "link": "https://www.firstalert4.com/2026/12/30/st-louis-trash-pickup-temporarily-reduced-once-week/",
-      "town": "St. Louis",
-      "place": "St. Louis, MO",
-      "first": "2026-12-29",
-      "last": "2027-01-10"
     },
     {
       "id": "2026-12-30-handy-belleville-trash",
@@ -84,18 +60,6 @@
       "place": "Edwardsville, IL",
       "first": "2026-12-30",
       "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-30-handy-tree-recycling",
-      "kind": "handy",
-      "title": "Drop off your real Christmas tree free at four county parks",
-      "body": "St. Louis County takes trees dawn to dusk through January 17 at Spanish Lake, Creve Coeur Lake, Queeny and Bee Tree parks. Take off lights, ornaments and stands first.",
-      "source": "First Alert 4",
-      "link": "https://www.firstalert4.com/2026/12/28/heres-how-recycle-your-christmas-tree-free/",
-      "town": "",
-      "place": "St. Louis County, MO",
-      "first": "2026-12-30",
-      "last": "2027-01-12"
     },
     {
       "id": "2026-12-30-handy-winterfest-fireworks",
@@ -265,30 +229,6 @@
       "last": "2027-01-01"
     },
     {
-      "id": "2026-12-31-safe-car-break-ins",
-      "kind": "safe",
-      "title": "Leave nothing in your car tonight, especially a gun",
-      "body": "About 20 cars were targeted early Wednesday in the Southwest Garden neighborhood, on Columbia, Magnolia and Hereford. Windows were smashed, but residents say nothing was taken.",
-      "source": "First Alert 4",
-      "link": "https://www.firstalert4.com/2026/12/31/car-break-ins-hit-st-louis-southwest-garden-neighborhood/",
-      "town": "",
-      "place": "St. Louis, MO",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-30-hard-i70-shooting",
-      "kind": "hard",
-      "title": "Berkeley police seek tips in deadly I-70 shooting",
-      "body": "A woman was killed and a man was hurt early Saturday on eastbound I-70 near I-170, in what police believe was road rage. Tips: CrimeStoppers, 866-371-8477.",
-      "source": "First Alert 4",
-      "link": "https://www.firstalert4.com/2026/12/29/berkeley-police-asking-help-search-suspect-deadly-i-70-shooting/",
-      "town": "",
-      "place": "Berkeley, MO",
-      "first": "2026-12-30",
-      "last": "2026-12-31"
-    },
-    {
       "id": "2026-12-30-hard-alton-shooting",
       "kind": "hard",
       "title": "Boy airlifted to hospital after shooting at Alton apartments",
@@ -299,18 +239,6 @@
       "place": "Alton, IL",
       "first": "2026-12-30",
       "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-hard-greater-ville",
-      "kind": "hard",
-      "title": "Man killed in shooting in Greater Ville neighborhood",
-      "body": "It happened about 7:50 p.m. Wednesday in the 3900 block of Garfield Avenue. Homicide detectives are investigating.",
-      "source": "First Alert 4",
-      "link": "https://www.firstalert4.com/2026/12/31/man-shot-killed-greater-ville-neighborhood/",
-      "town": "",
-      "place": "St. Louis, MO",
-      "first": "2026-12-31",
-      "last": "2027-01-01"
     }
   ]
 }

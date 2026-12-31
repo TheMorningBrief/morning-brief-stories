@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:49:08-06:00",
+  "updated": "2026-12-31T06:55:19-06:00",
   "stories": [
     {
       "id": "2026-12-31-good-cherokee-street",
@@ -62,39 +62,39 @@
       "last": "2027-01-02"
     },
     {
-      "id": "2026-12-30-handy-history-museum-noon",
+      "id": "2026-12-31-handy-noon-years-eve",
       "kind": "handy",
       "title": "Free Noon Year's Eve party at the Missouri History Museum",
-      "body": "Come by Thursday from 10 a.m. to 1 p.m., with balloon drops at 11 a.m. and noon. No reservation needed.",
-      "source": "STL Parent",
-      "link": "https://www.stlparent.com/event/noon-years-eve-celebration-missouri-history-museum",
+      "body": "It runs Thursday from 10 a.m. to 1 p.m., with balloon drops at 11 a.m. and noon.",
+      "source": "Forest Park Forever",
+      "link": "https://www.forestparkforever.org/calendar/2026/mo-history-noon-years-eve",
       "town": "",
       "place": "St. Louis, MO",
-      "first": "2026-12-30",
+      "first": "2026-12-31",
       "last": "2026-12-31"
     },
     {
-      "id": "2026-12-30-handy-edwardsville-noon",
+      "id": "2026-12-31-handy-new-years-at-noon",
       "kind": "handy",
       "title": "Kids can ring in the New Year at noon in Edwardsville",
-      "body": "The Edwardsville Children's Museum starts the fun at 10:30 a.m. Thursday, with a balloon drop at noon. Admission is $10 to $12, and only children need a ticket.",
-      "source": "STL Parent",
-      "link": "https://www.stlparent.com/event/new-years-eve-noon-edwardsville-childrens-museum",
+      "body": "The Edwardsville Children's Museum party runs 10:30 a.m. to 1 p.m. Thursday, with a balloon drop at noon. Only children need a ticket, $10 for members and $12 for others.",
+      "source": "Rivers and Routes",
+      "link": "https://www.riversandroutes.com/blog/new-years-spots-that-pop/",
       "town": "",
       "place": "Edwardsville, IL",
-      "first": "2026-12-30",
+      "first": "2026-12-31",
       "last": "2026-12-31"
     },
     {
-      "id": "2026-12-30-handy-winterfest-fireworks",
+      "id": "2026-12-31-handy-kiener-fireworks",
       "kind": "handy",
       "title": "Early New Year's Eve fireworks at Kiener Plaza, 8 p.m.",
-      "body": "The Winterfest countdown and fireworks Thursday are free to attend. Skate rentals cost extra.",
-      "source": "STL Parent",
-      "link": "https://www.stlparent.com/node/22685",
+      "body": "Winterfest's party starts at 4 p.m. Thursday with a DJ, live music and fire dancers. It's free to attend, but space is limited.",
+      "source": "Gateway Arch Park Foundation",
+      "link": "https://www.archpark.org/events/winterfest",
       "town": "",
       "place": "St. Louis, MO",
-      "first": "2026-12-30",
+      "first": "2026-12-31",
       "last": "2026-12-31"
     },
     {
@@ -169,26 +169,14 @@
       "last": "2026-12-31"
     },
     {
-      "id": "2026-12-31-talk-mid-america-adventure",
+      "id": "2026-12-31-talk-former-six-flags",
       "kind": "talk",
       "title": "What was your favorite ride at Six Flags St. Louis?",
-      "body": "The park is becoming Mid America Adventure and plans to reopen under that name on April 17.",
-      "source": "West Newsmagazine",
-      "link": "https://www.westnewsmagazine.com/news/former-six-flags-park-begins-multi-year-park-transformation/article_689f683d-244a-4979-b7a3-528a6091b82c.html",
+      "body": "The park is now Mid America Adventure, and its 2027 season opens April 17.",
+      "source": "Mid America Adventure",
+      "link": "https://midamericaadventure.enchantedparks.com/news/mid-america-adventure-begins-next-chapter/",
       "town": "",
       "place": "Eureka, MO",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-talk-new-sport",
-      "kind": "talk",
-      "title": "Would you try a brand-new sport your senior year?",
-      "body": "A Chaminade hockey player did. He became the soccer team's goalkeeper this fall and helped win a state title.",
-      "source": "West Newsmagazine",
-      "link": "https://www.westnewsmagazine.com/sports/chaminades-masson-adds-state-soccer-championship-to-his-challenge-cup-championship/article_3b8c4847-600a-4bd5-a853-c709dafdea0e.html",
-      "town": "",
-      "place": "St. Louis County, MO",
       "first": "2026-12-31",
       "last": "2026-12-31"
     },
@@ -217,26 +205,14 @@
       "last": "2026-12-31"
     },
     {
-      "id": "2026-12-31-world-rose-parade",
+      "id": "2026-12-31-world-rose-parade-moved",
       "kind": "world",
-      "title": "Rose Parade postponed as big storm soaks California",
-      "body": "It won't be on TV New Year's morning. Organizers hope for Saturday but haven't confirmed it. The Rose Bowl game is still planned for Friday.",
-      "source": "CP24",
-      "link": "https://www.cp24.com/news/world/2026/12/31/wild-california-weather-postpones-rose-parade-brings-blizzard-conditions-flooding/",
+      "title": "Rose Parade won't be held on New Year's Day",
+      "body": "Organizers put it off because of the weather forecast. They hope for Saturday but haven't confirmed it. The Rose Bowl game is still planned for Friday.",
+      "source": "City of Pasadena",
+      "link": "https://www.cityofpasadena.net/district6/news-announcements/rose-parade-postponed-rose-bowl-game-still-scheduled/",
       "town": "",
       "place": "Pasadena, CA",
-      "first": "2026-12-31",
-      "last": "2027-01-01"
-    },
-    {
-      "id": "2026-12-31-world-new-year-truce",
-      "kind": "world",
-      "title": "Russia and Ukraine begin a two-day New Year's truce",
-      "body": "It started overnight, and each side has accused the other of breaking last week's Christmas truce. More prisoners are due to go home Thursday, and more peace talks are planned next month.",
-      "source": "News4JAX / AP",
-      "link": "https://www.news4jax.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
-      "town": "",
-      "place": "",
       "first": "2026-12-31",
       "last": "2027-01-01"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:46:24-06:00",
+  "updated": "2026-12-31T06:49:08-06:00",
   "stories": [
     {
       "id": "2026-12-31-good-cherokee-street",
@@ -24,6 +24,30 @@
       "place": "Wildwood, MO",
       "first": "2026-12-31",
       "last": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-handy-stl-trash-catch-up",
+      "kind": "handy",
+      "title": "St. Louis city crews are catching up on late trash pickups",
+      "body": "Keep roll carts at the curb until they're emptied. Crews are working overtime Friday and Saturday, and the city expects its regular schedule back the week of January 11.",
+      "source": "City of St. Louis",
+      "link": "https://www.stlouis-mo.gov/government/departments/mayor/news/additional-refuse-collection.cfm",
+      "town": "St. Louis",
+      "place": "St. Louis, MO",
+      "first": "2026-12-31",
+      "last": "2027-01-03"
+    },
+    {
+      "id": "2026-12-31-handy-stl-city-trees",
+      "kind": "handy",
+      "title": "St. Louis city residents can recycle Christmas trees at three parks",
+      "body": "Forest Park, O'Fallon Park and Carondelet Park take real trees through January 31. Take off lights, ornaments and the stand, and don't bag the tree.",
+      "source": "City of St. Louis",
+      "link": "https://www.stlouis-mo.gov/government/departments/street/refuse/resident-dumping/christmas-trees-recycling.cfm",
+      "town": "St. Louis",
+      "place": "St. Louis, MO",
+      "first": "2026-12-31",
+      "last": "2027-01-13"
     },
     {
       "id": "2026-12-30-handy-belleville-trash",
@@ -71,18 +95,6 @@
       "town": "",
       "place": "St. Louis, MO",
       "first": "2026-12-30",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-score-blues",
-      "kind": "score",
-      "title": "Blues at Golden Knights, 2 p.m.",
-      "body": "NHL hockey in Las Vegas. It's on First Alert ABC and Blue Note+, with radio on 101 ESPN.",
-      "source": "St. Louis Blues",
-      "link": "https://www.nhl.com/blues/news/preview-blues-at-golden-knights-123126",
-      "town": "",
-      "place": "Las Vegas, NV",
-      "first": "2026-12-31",
       "last": "2026-12-31"
     },
     {

@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-31T11:42:19-06:00",
+  "updated": "2026-12-31T18:42:24-06:00",
   "stories": [
+    {
+      "id": "2026-12-31-good-alton-eagle-festival",
+      "kind": "good",
+      "title": "Meet live eagles at Alton's free Eagle Ice Festival on January 9",
+      "body": "The Saturday festival runs 10 a.m. to 4 p.m. with live eagles, ice carving, music and dam tours. Admission is free, though a few extras cost money.",
+      "source": "Great Rivers & Routes",
+      "link": "https://www.riversandroutes.com/events/alton-eagle-ice-festival-2027/",
+      "town": "",
+      "place": "Alton, IL",
+      "first": "2026-12-31",
+      "last": "2026-12-31",
+      "more": {
+        "what": [
+          "Lincoln-Douglas Square in downtown Alton will have a live eagle meet and greet, ice carving, live music, face painting, a balloon artist and food vendors.",
+          "At Melvin Price Locks and Dam, there will be a sled dog demonstration, an eagle movie, kids' crafts and dam tours every 30 minutes.",
+          "The Audubon Center at Riverlands will have guided bird hikes and s'mores for a donation. Its eagle meet and greet costs $10 a person and needs a ticket."
+        ],
+        "why": "",
+        "next": "The festival is Saturday, January 9. An eagle-themed market at Old Bakery Beer Company runs 11:30 a.m. to 4 p.m. that day."
+      }
+    },
     {
       "id": "2026-12-31-good-cherokee-street",
       "kind": "good",
@@ -60,30 +81,6 @@
       "place": "Belleville, IL",
       "first": "2026-12-30",
       "last": "2027-01-02"
-    },
-    {
-      "id": "2026-12-31-handy-noon-years-eve",
-      "kind": "handy",
-      "title": "Free Noon Year's Eve party at the Missouri History Museum",
-      "body": "It runs Thursday from 10 a.m. to 1 p.m., with balloon drops at 11 a.m. and noon.",
-      "source": "Forest Park Forever",
-      "link": "https://www.forestparkforever.org/calendar/2026/mo-history-noon-years-eve",
-      "town": "",
-      "place": "St. Louis, MO",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-handy-new-years-at-noon",
-      "kind": "handy",
-      "title": "Kids can ring in the New Year at noon in Edwardsville",
-      "body": "The Edwardsville Children's Museum party runs 10:30 a.m. to 1 p.m. Thursday, with a balloon drop at noon. Only children need a ticket, $10 for members and $12 for others.",
-      "source": "Rivers and Routes",
-      "link": "https://www.riversandroutes.com/blog/new-years-spots-that-pop/",
-      "town": "",
-      "place": "Edwardsville, IL",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
     },
     {
       "id": "2026-12-31-handy-kiener-fireworks",
@@ -207,10 +204,10 @@
     {
       "id": "2026-12-31-world-rose-parade-moved",
       "kind": "world",
-      "title": "Rose Parade won't be held on New Year's Day",
-      "body": "Organizers put it off because of the weather forecast. They hope for Saturday but haven't confirmed it. The Rose Bowl game is still planned for Friday.",
+      "title": "Rose Parade moves to Saturday at 8 a.m. Pacific",
+      "body": "Heavy rain is expected in Pasadena on New Year's Day. The Rose Bowl game is still on for Friday at 5 p.m. Pacific.",
       "source": "City of Pasadena",
-      "link": "https://www.cityofpasadena.net/district6/news-announcements/rose-parade-postponed-rose-bowl-game-still-scheduled/",
+      "link": "https://www.cityofpasadena.net/city-manager/news/city-of-pasadena-and-tournament-of-roses-issue-rescheduled-rose-parade-date-and-provide-tips-for-rose-bowl-game-goers/",
       "town": "",
       "place": "Pasadena, CA",
       "first": "2026-12-31",
@@ -249,6 +246,18 @@
       "link": "https://riverbender.com/news/details/man-charged-in-glasgow-village-fatal-shooting-99447.cfm",
       "town": "",
       "place": "St. Louis County, MO",
+      "first": "2026-12-31",
+      "last": "2027-01-01"
+    },
+    {
+      "id": "2026-12-31-hard-the-ville",
+      "kind": "hard",
+      "title": "Man shot and killed in The Ville neighborhood",
+      "body": "Officers were called to the 3900 block of Garfield about 7:45 p.m. Wednesday. Homicide detectives are investigating.",
+      "source": "St. Louis Metropolitan Police Department",
+      "link": "https://slmpd.org/man-shot-killed-in-the-ville-2/",
+      "town": "",
+      "place": "St. Louis, MO",
       "first": "2026-12-31",
       "last": "2027-01-01"
     }

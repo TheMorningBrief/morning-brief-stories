@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:25:16-06:00",
+  "updated": "2027-01-01T11:42:52-06:00",
   "stories": [
     {
       "id": "2027-01-01-good-highland-house-of-hope",
@@ -300,9 +300,9 @@
       "id": "2026-12-31-world-prisoners-home",
       "kind": "world",
       "title": "Russia and Ukraine free more prisoners as a New Year's truce begins",
-      "body": "Each side sent home 350 prisoners Wednesday and 350 more Thursday. The 48-hour truce appeared to be holding early Thursday, though Russia accuses Ukraine of violations.",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+      "body": "Each side sent home 350 prisoners Thursday. Both now accuse the other of breaking the New Year's truce thousands of times, and those claims haven't been confirmed.",
+      "source": "ABC News (Australia)",
+      "link": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
       "town": "",
       "place": "",
       "first": "2026-12-31",
@@ -331,6 +331,96 @@
       "place": "St. Louis, MO",
       "first": "2026-12-31",
       "last": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-hard-belleville-h-street",
+      "kind": "hard",
+      "title": "Police arrest suspect after New Year's Eve shooting in Belleville",
+      "body": "One person was seriously hurt about 7 p.m. Thursday in the 300 block of West H Street. Police are still investigating. An arrest is not a conviction.",
+      "source": "RiverBender",
+      "link": "https://www.riverbender.com/news/details/belleville-police-arrest-suspect-after-new-years-eve-shooting-99457.cfm",
+      "town": "",
+      "place": "Belleville, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-02"
+    }
+  ],
+  "nearby": [
+    {
+      "id": "2027-01-01-good-decatur-retire",
+      "kind": "good",
+      "title": "Decatur ranks second in the U.S. for affordable retirement",
+      "body": "U.S. News & World Report put the city near the top of its 2026-2027 list of affordable places to retire.",
+      "source": "City of Decatur",
+      "link": "https://decaturil.gov/m/NewsFlash/Home/Detail/837",
+      "town": "",
+      "place": "Decatur, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-01",
+      "area": "decatur",
+      "more": {
+        "what": [
+          "The ranking looks at quality of life, value, health care, taxes, the job market and how many older adults live in or move to a city.",
+          "Decatur is also 16th on the magazine's list of the best places to live in Illinois."
+        ],
+        "why": "It follows another high mark: Decatur was named the best affordable place to live in the country for 2025-2026.",
+        "next": ""
+      }
+    },
+    {
+      "id": "2027-01-01-handy-decatur-saturday-stroll",
+      "kind": "handy",
+      "title": "Free nature stroll Saturday at Rock Springs",
+      "body": "A naturalist leads the walk along a trail. You don't need to register, but dress for the weather.",
+      "source": "Macon County Conservation District",
+      "link": "https://www.maconccd.org/events/saturday-stroll/2027-01-02/",
+      "town": "",
+      "place": "Decatur, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-02",
+      "area": "decatur",
+      "start": "2027-01-02T10:00",
+      "end": "",
+      "where": "Rock Springs Nature Center, 3939 Nearing Lane, Decatur, IL 62521"
+    },
+    {
+      "id": "2027-01-01-handy-decatur-yard-waste",
+      "kind": "handy",
+      "title": "Decatur's January yard waste pickups start next week",
+      "body": "Dates depend on your hauler: GFL is January 4-8, Doolin Disposal January 6, Waste Management January 11-15 and Jeremy Doolin Disposal January 13. Murrell's dates aren't set yet.",
+      "source": "City of Decatur",
+      "link": "https://decaturil.gov/m/NewsFlash/Home/Detail/841",
+      "town": "",
+      "place": "Decatur, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-14",
+      "area": "decatur"
+    },
+    {
+      "id": "2027-01-01-handy-illinois-bald-eagles",
+      "kind": "handy",
+      "title": "About 3,000 bald eagles spend the winter in Illinois",
+      "body": "They settle in at least 27 counties. Guided shuttle tours run from Alton on several dates in January and February.",
+      "source": "Enjoy Illinois",
+      "link": "https://www.enjoyillinois.com/things-to-do/outdoor-recreation/bird-and-eagle-watching/",
+      "town": "",
+      "place": "Illinois",
+      "first": "2027-01-01",
+      "last": "2027-01-08",
+      "area": "IL"
+    },
+    {
+      "id": "2027-01-01-handy-missouri-bald-eagles",
+      "kind": "handy",
+      "title": "Now is a good time to spot bald eagles in Missouri",
+      "body": "Look in big trees along the water through early February. Go early in the morning to see them fly and fish.",
+      "source": "Missouri Department of Conservation",
+      "link": "https://mdc.mo.gov/events/eagle-days",
+      "town": "",
+      "place": "Missouri",
+      "first": "2027-01-01",
+      "last": "2027-01-08",
+      "area": "MO"
     }
   ],
   "quiz": {

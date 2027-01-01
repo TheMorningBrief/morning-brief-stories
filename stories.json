@@ -1,50 +1,160 @@
 {
-  "updated": "2026-12-31T18:42:24-06:00",
+  "updated": "2027-01-01T04:25:16-06:00",
   "stories": [
     {
-      "id": "2026-12-31-good-alton-eagle-festival",
+      "id": "2027-01-01-good-highland-house-of-hope",
       "kind": "good",
-      "title": "Meet live eagles at Alton's free Eagle Ice Festival on January 9",
-      "body": "The Saturday festival runs 10 a.m. to 4 p.m. with live eagles, ice carving, music and dam tours. Admission is free, though a few extras cost money.",
-      "source": "Great Rivers & Routes",
-      "link": "https://www.riversandroutes.com/events/alton-eagle-ice-festival-2027/",
+      "title": "Highland store helps adults with disabilities find jobs",
+      "body": "Holly's House of Hope pairs a secondhand shop with an apprenticeship program. At least 15 people have gone on to placements at local spots like the YMCA.",
+      "source": "St. Louis Public Radio",
+      "link": "https://www.stlpr.org/show/st-louis-on-the-air/2026-12-24/second-hand-store-madison-county-offers-apprenticeships-adults-disabilities",
       "town": "",
-      "place": "Alton, IL",
-      "first": "2026-12-31",
-      "last": "2026-12-31",
+      "place": "Highland, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-good-zoo-kingfishers",
+      "kind": "good",
+      "title": "Two rare birds hatched at the Saint Louis Zoo now fly free",
+      "body": "The Guam kingfishers were released on a Pacific island a few weeks ago. Fewer than 150 of these birds are left in the world.",
+      "source": "Saint Louis Zoo",
+      "link": "https://stlzoo.org/news/saint-louis-zoo-birds-released-into-the-wild-on-palmyra-atoll",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-01",
+      "last": "2027-01-01",
       "more": {
         "what": [
-          "Lincoln-Douglas Square in downtown Alton will have a live eagle meet and greet, ice carving, live music, face painting, a balloon artist and food vendors.",
-          "At Melvin Price Locks and Dam, there will be a sled dog demonstration, an eagle movie, kids' crafts and dam tours every 30 minutes.",
-          "The Audubon Center at Riverlands will have guided bird hikes and s'mores for a donation. Its eagle meet and greet costs $10 a person and needs a ticket."
+          "The two birds, called sihek, hatched at the Zoo in 2022 and 2026. They reached Palmyra Atoll on November 14 with three others from U.S. zoos.",
+          "After two weeks getting used to the island in aviaries, the five were released on November 27 and December 1. A field team has already seen them catching their own food."
         ],
-        "why": "",
-        "next": "The festival is Saturday, January 9. An eagle-themed market at Old Bakery Beer Company runs 11:30 a.m. to 4 p.m. that day."
+        "why": "Guam kingfishers were declared extinct in the wild in 1988, after a snake brought to Guam by accident wiped them out there. Fewer than 15 live in the wild today.",
+        "next": "More birds will be released each year until 20 have settled in as breeding pairs on Palmyra. The Zoo plans to keep helping."
       }
     },
     {
-      "id": "2026-12-31-good-cherokee-street",
+      "id": "2027-01-01-good-chesterfield-pool",
       "kind": "good",
-      "title": "New shops are filling empty storefronts on Cherokee Street",
-      "body": "Local makers pay rent based on their sales for the first six months. A candle gallery, a vintage shop and a nail studio are open, and two more shops are due in January.",
+      "title": "Chesterfield's pool gets one more summer, then a big makeover",
+      "body": "The city pool will open for 2027 before a $34.5 million rebuild in the same spot. The new one, with a longer lazy river, is expected around Memorial Day 2029.",
       "source": "St. Louis Public Radio",
-      "link": "https://www.stlpr.org/economy-business/2026-12-29/local-entrepreneurs-vacant-cherokee-street-storefronts-businesses-grow",
+      "link": "https://www.stlpr.org/government-politics-issues/2026-12-31/chesterfield-pool-34-5-million-revamp",
       "town": "",
-      "place": "St. Louis, MO",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
+      "place": "Chesterfield, MO",
+      "first": "2027-01-01",
+      "last": "2027-01-01"
     },
     {
-      "id": "2026-12-31-good-babler-hike",
-      "kind": "good",
-      "title": "Start 2027 with a guided New Year's Day hike at Babler",
-      "body": "First Day Hikes set out Friday at noon and 2 p.m. on the 1.2-mile Hawthorn Trail. Sign up online first, since space is limited.",
-      "source": "Missouri State Parks",
-      "link": "https://mostateparks.com/event/2027-fdh-4bab",
+      "id": "2027-01-01-handy-il-203-ramps",
+      "kind": "handy",
+      "title": "Illinois 203 closes at I-55/70 starting Monday",
+      "body": "Through traffic and two ramps close near Collinsville Road, so plan on a detour. The work starts if weather allows and should last until summer 2027.",
+      "source": "Illinois Department of Transportation",
+      "link": "https://illinois-department-of-transportation.prezly.com/illinois-203-and-ramp-closures-at-i-5570-in-st-clair-county-begin-jan-4",
       "town": "",
-      "place": "Wildwood, MO",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
+      "place": "St. Clair County, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-08"
+    },
+    {
+      "id": "2027-01-01-handy-edwardsville-trash",
+      "kind": "handy",
+      "title": "Edwardsville Friday trash pickup moves to Saturday",
+      "body": "Friday trash and recycling run a day late because of New Year's Day.",
+      "source": "City of Edwardsville",
+      "link": "https://www.cityofedwardsville.com/223/Waste-Collection-Recycling",
+      "town": "Edwardsville",
+      "place": "Edwardsville, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-handy-metro-holiday-service",
+      "kind": "handy",
+      "title": "MetroLink and MetroBus run holiday schedules today",
+      "body": "On New Year's Day, MetroBus follows its Sunday schedule and MetroLink follows its weekend one.",
+      "source": "Metro Transit",
+      "link": "https://www.metrostlouis.org/holiday-schedules/",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-01",
+      "last": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-handy-brickline-hike",
+      "kind": "handy",
+      "title": "Free New Year's Day walk on the Brickline Greenway",
+      "body": "A guide leads this 2-mile city walk through nature, culture and history. Register online before you go.",
+      "source": "Great Rivers Greenway",
+      "link": "https://greatriversgreenway.org/events/new-years-day-brickline-greenway-urban-hike",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-01",
+      "last": "2027-01-01",
+      "start": "2027-01-01T13:00",
+      "end": "2027-01-01T15:00",
+      "where": "Brickline Greenway, Market Street at 20th Street, St. Louis, MO 63103"
+    },
+    {
+      "id": "2027-01-01-handy-three-kings",
+      "kind": "handy",
+      "title": "Meet the Three Kings at Kiener Plaza on Saturday",
+      "body": "The Hispanic Festival and the Puerto Rican Society host the celebration at Winterfest. Admission is free, and skate rentals cost extra.",
+      "source": "Gateway Arch Park Foundation",
+      "link": "https://www.archpark.org/events/winterfest",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-01",
+      "last": "2027-01-02",
+      "start": "2027-01-02T14:00",
+      "end": "",
+      "where": "Kiener Plaza, St. Louis, MO"
+    },
+    {
+      "id": "2027-01-01-handy-weldon-spring-tour",
+      "kind": "handy",
+      "title": "Free history and science tour at Weldon Spring on Saturday",
+      "body": "See how the site went from wartime work to a major cleanup. The guided tour takes about 45 minutes, and you don't need to sign up.",
+      "source": "Explore St. Louis",
+      "link": "https://explorestlouis.com/event/history-and-science-tour/2027-01-02/",
+      "town": "",
+      "place": "St. Charles, MO",
+      "first": "2027-01-01",
+      "last": "2027-01-02",
+      "start": "2027-01-02T14:00",
+      "end": "2027-01-02T15:00",
+      "where": "Weldon Spring Site Interpretive Center, 7295 Highway 94 South, St. Charles, MO 63304"
+    },
+    {
+      "id": "2027-01-01-handy-belleville-show",
+      "kind": "handy",
+      "title": "The Belleville Show opens downtown Saturday night",
+      "body": "More than 35 artists and collectors share paintings, sculpture, photos and even skateboards. The show stays up through January 31.",
+      "source": "Explore Belleville",
+      "link": "https://explorebelleville.net/event/the-belleville-show-home-as-a-concept/",
+      "town": "",
+      "place": "Belleville, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-02",
+      "start": "2027-01-02T17:00",
+      "end": "2027-01-02T20:00",
+      "where": "Public Defender Art + Zines, 123 W Main Street, Belleville, IL 62220"
+    },
+    {
+      "id": "2027-01-01-handy-edwardsville-dance-party",
+      "kind": "handy",
+      "title": "Kids' dance party Thursday at the Edwardsville Children's Museum",
+      "body": "It's included with museum admission, and you don't need to register.",
+      "source": "Edwardsville Children's Museum",
+      "link": "https://edwcm.org/calendar-and-events/",
+      "town": "",
+      "place": "Edwardsville, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-07",
+      "start": "2027-01-07T10:30",
+      "end": "",
+      "where": "Edwardsville Children's Museum, 722 Holyoake Road, Edwardsville, IL 62025"
     },
     {
       "id": "2026-12-31-handy-stl-trash-catch-up",
@@ -83,123 +193,96 @@
       "last": "2027-01-02"
     },
     {
-      "id": "2026-12-31-handy-kiener-fireworks",
-      "kind": "handy",
-      "title": "Early New Year's Eve fireworks at Kiener Plaza, 8 p.m.",
-      "body": "Winterfest's party starts at 4 p.m. Thursday with a DJ, live music and fire dancers. It's free to attend, but space is limited.",
-      "source": "Gateway Arch Park Foundation",
-      "link": "https://www.archpark.org/events/winterfest",
-      "town": "",
-      "place": "St. Louis, MO",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-score-slu-fordham",
+      "id": "2027-01-01-score-jefferson-festus",
       "kind": "score",
-      "title": "Fordham 91, SLU 82",
-      "body": "Men's college basketball, Wednesday's Atlantic 10 opener. Next up: St. Bonaventure at Chaifetz Arena on Saturday at 3 p.m.",
-      "source": "SLU Athletics",
-      "link": "https://slubillikens.com/news/2026/12/30/mens-basketball-billikens-fall-at-fordham-in-a10-opener.aspx",
-      "town": "",
-      "place": "Bronx, NY",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-score-siue-lindenwood",
-      "kind": "score",
-      "title": "SIUE 74, Lindenwood 62",
-      "body": "Men's college basketball, Wednesday's Ohio Valley Conference opener. Next up: at Western Illinois on Saturday at 3:30 p.m.",
-      "source": "SIUE Athletics",
-      "link": "https://siuecougars.com/sports/mens-basketball/schedule/2026-27",
-      "town": "",
-      "place": "Edwardsville, IL",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-score-collinsville-final",
-      "kind": "score",
-      "title": "Principia 74, Decatur MacArthur 60",
-      "body": "Boys high school basketball, Wednesday's Collinsville Holiday Classic championship.",
-      "source": "Collinsville Holiday Classic",
-      "link": "https://www.collinsvilleholidayclassic.org/",
-      "town": "",
-      "place": "Collinsville, IL",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-score-ofallon-granite-city",
-      "kind": "score",
-      "title": "O'Fallon 69, Granite City 64",
-      "body": "Boys high school basketball, Wednesday's third-place game at the Collinsville Holiday Classic.",
-      "source": "Collinsville Holiday Classic",
-      "link": "https://www.collinsvilleholidayclassic.org/",
-      "town": "",
-      "place": "Collinsville, IL",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-score-micds-cbc",
-      "kind": "score",
-      "title": "MICDS 64, CBC 57",
-      "body": "Boys high school basketball, Wednesday at the Don Maurer Holiday Invitational.",
+      "title": "Jefferson 55, Festus 53",
+      "body": "Boys high school basketball, Thursday at the Central Christmas Tournament in Park Hills.",
       "source": "MSHSAA",
-      "link": "https://www.mshsaa.org/activities/Scoreboard.aspx?alg=5&date=12302026",
+      "link": "https://www.mshsaa.org/activities/Scoreboard.aspx?alg=5&date=12312026",
+      "town": "",
+      "place": "Park Hills, MO",
+      "first": "2027-01-01",
+      "last": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-talk-lottery-ticket",
+      "kind": "talk",
+      "title": "What's the first thing you'd do with $781 million?",
+      "body": "A Casey's in Wood River sold the winning Mega Millions ticket for the December 8 drawing. The winner has a year to claim it.",
+      "source": "St. Louis Public Radio",
+      "link": "https://www.stlpr.org/news-briefs/2026-12-24/781m-lottery-ticket-sold-metro-east-winner-hasnt-claimed-jackpot",
+      "town": "",
+      "place": "Wood River, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-talk-baseball-moment",
+      "kind": "talk",
+      "title": "What's the greatest moment in St. Louis baseball?",
+      "body": "The Missouri History Museum picked 100 of them for a free exhibit, open through September 7.",
+      "source": "RiverBender",
+      "link": "https://www.riverbender.com/news/details/missouri-history-museum-announcesst-louis-at-bat-100-moments-in-baseball-history-96731.cfm",
       "town": "",
       "place": "St. Louis, MO",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
+      "first": "2027-01-01",
+      "last": "2027-01-01"
     },
     {
-      "id": "2026-12-29-talk-way-of-lights",
+      "id": "2027-01-01-talk-eagle-spotting",
       "kind": "talk",
-      "title": "Best place around here to see Christmas lights?",
-      "body": "The Way of Lights in Belleville is open through Thursday night.",
-      "source": "Downstate Illinois",
-      "link": "https://www.downstateil.org/events/our-lady-of-the-snows-way-of-lights-2026",
-      "town": "",
-      "first": "2026-12-29",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-talk-former-six-flags",
-      "kind": "talk",
-      "title": "What was your favorite ride at Six Flags St. Louis?",
-      "body": "The park is now Mid America Adventure, and its 2027 season opens April 17.",
-      "source": "Mid America Adventure",
-      "link": "https://midamericaadventure.enchantedparks.com/news/mid-america-adventure-begins-next-chapter/",
-      "town": "",
-      "place": "Eureka, MO",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
-    },
-    {
-      "id": "2026-12-31-talk-alton-pelicans",
-      "kind": "talk",
-      "title": "Ever spotted a pelican on the Mississippi?",
-      "body": "White pelicans stop near Alton every spring and fall. A park ranger says about 99 percent have moved on for winter.",
-      "source": "RiverBender",
-      "link": "https://www.riverbender.com/news/details/majestic-alton-sunset-photo-captures-pelican-before-seasonal-departure-99419.cfm",
+      "title": "Ever spotted a bald eagle around here?",
+      "body": "Hundreds spend the winter near Alton and Grafton, from late December to early March.",
+      "source": "Great Rivers & Routes",
+      "link": "https://www.riversandroutes.com/things-to-do/outdoors-and-recreation/eagle-watching/",
       "town": "",
       "place": "Alton, IL",
-      "first": "2026-12-31",
-      "last": "2026-12-31"
+      "first": "2027-01-01",
+      "last": "2027-01-01"
     },
     {
-      "id": "2026-12-30-world-health-law",
+      "id": "2027-01-01-talk-electric-shuttles",
+      "kind": "talk",
+      "title": "Would you notice if your airport shuttle was electric?",
+      "body": "Lambert Airport added nine electric ones. They're quieter and can go up to 150 miles on a charge.",
+      "source": "St. Louis Public Radio",
+      "link": "https://www.stlpr.org/economy-business/2026-12-29/st-louis-lambert-airport-ev-shuttles",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-01",
+      "last": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-world-canada-car-tariffs",
       "kind": "world",
-      "title": "New health care law aims to make hospital prices easier to see",
-      "body": "The president signed the bipartisan package Tuesday. It raises Medicare payments to doctors by 2.4% in 2027, and hospitals must post prices for at least 300 services starting in 2028.",
-      "source": "Becker's Hospital Review",
-      "link": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
+      "title": "U.S. plans to raise tariffs on Canadian cars and parts to 35%",
+      "body": "The president signed the order Thursday, up from 25%, but it gives no start date. Analysts expect higher costs for car buyers.",
+      "source": "NPR, via St. Louis Public Radio",
+      "link": "https://www.stlpr.org/npr/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
       "town": "",
       "place": "Washington, DC",
-      "first": "2026-12-30",
-      "last": "2026-12-31"
+      "first": "2027-01-01",
+      "last": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-world-irs-mileage-rate",
+      "kind": "world",
+      "title": "Driving for work? The IRS mileage rate is now 76.5 cents",
+      "body": "The new rate starts today, up half a cent from July. The rate for charity driving stays at 14 cents a mile.",
+      "source": "IRS",
+      "link": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
+      "town": "",
+      "place": "Washington, DC",
+      "first": "2027-01-01",
+      "last": "2027-01-02",
+      "more": {
+        "what": [
+          "For 2027, the standard rate is 76.5 cents a mile for business driving, 22.5 cents for medical trips and 14 cents for charity work.",
+          "It covers cars, vans, pickups and panel trucks, whether they run on gas, diesel or electricity."
+        ],
+        "why": "People who drive for business can use the rate to figure a tax deduction instead of adding up what the vehicle really cost them. Using it is optional.",
+        "next": ""
+      }
     },
     {
       "id": "2026-12-31-world-rose-parade-moved",
@@ -226,18 +309,6 @@
       "last": "2027-01-01"
     },
     {
-      "id": "2026-12-30-hard-alton-shooting",
-      "kind": "hard",
-      "title": "Boy airlifted to hospital after shooting at Alton apartments",
-      "body": "It happened Tuesday evening in the 1100 block of Washington Avenue. Police say it was not random and those involved knew each other. Tips: 618-463-3505, ext. 631.",
-      "source": "RiverBender",
-      "link": "https://www.riverbender.com/news/details/juvenile-hospitalized-after-shooting-at-alton-apartment-complex-99411.cfm",
-      "town": "",
-      "place": "Alton, IL",
-      "first": "2026-12-30",
-      "last": "2026-12-31"
-    },
-    {
       "id": "2026-12-31-hard-glasgow-village",
       "kind": "hard",
       "title": "Man charged with murder in Glasgow Village shooting",
@@ -261,5 +332,72 @@
       "first": "2026-12-31",
       "last": "2027-01-01"
     }
-  ]
+  ],
+  "quiz": {
+    "id": "2027-01-01",
+    "first": "2027-01-01",
+    "last": "2027-01-07",
+    "q": [
+      {
+        "ask": "How is rent set for new Cherokee Street shops in their first six months?",
+        "pick": [
+          "A flat $100 a month",
+          "10% of their sales",
+          "By the size of the shop"
+        ],
+        "right": 1,
+        "fact": "Five local businesses are taking part in the program, called the Pulse Project.",
+        "link": "https://www.stlpr.org/economy-business/2026-12-29/local-entrepreneurs-vacant-cherokee-street-storefronts-businesses-grow",
+        "source": "St. Louis Public Radio"
+      },
+      {
+        "ask": "Besides eagles, which animals have a demonstration at the Alton Eagle Ice Festival?",
+        "pick": [
+          "Sled dogs",
+          "Reindeer",
+          "Penguins"
+        ],
+        "right": 0,
+        "fact": "The St. Louis Gateway Sled Dog Club will show how the dogs are harnessed on January 9.",
+        "link": "https://www.riversandroutes.com/events/alton-eagle-ice-festival-2027/",
+        "source": "Great Rivers & Routes"
+      },
+      {
+        "ask": "What is the new name of the former Six Flags St. Louis?",
+        "pick": [
+          "Gateway Thrill Park",
+          "River City Adventure",
+          "Mid America Adventure"
+        ],
+        "right": 2,
+        "fact": "The park first opened in 1971, and its 2027 season starts April 17.",
+        "link": "https://midamericaadventure.enchantedparks.com/news/mid-america-adventure-begins-next-chapter/",
+        "source": "Mid America Adventure"
+      },
+      {
+        "ask": "Which team won this season's Collinsville Holiday Classic?",
+        "pick": [
+          "O'Fallon",
+          "Principia",
+          "Granite City"
+        ],
+        "right": 1,
+        "fact": "Principia beat Decatur MacArthur 74-60 in the final on December 30.",
+        "link": "https://www.collinsvilleholidayclassic.org/",
+        "source": "Collinsville Holiday Classic"
+      },
+      {
+        "ask": "What does St. Louis turn recycled Christmas trees into?",
+        "pick": [
+          "Mulch",
+          "Park benches",
+          "Firewood"
+        ],
+        "right": 0,
+        "fact": "City residents can pick up the mulch at the same three parks that take the trees.",
+        "link": "https://www.stlouis-mo.gov/government/departments/street/refuse/resident-dumping/christmas-trees-recycling.cfm",
+        "source": "City of St. Louis"
+      }
+    ]
+  }
 }

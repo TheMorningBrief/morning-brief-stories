@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:42:52-06:00",
+  "updated": "2027-01-01T18:42:29-06:00",
   "stories": [
     {
       "id": "2027-01-01-good-highland-house-of-hope",
@@ -46,6 +46,26 @@
       "last": "2027-01-01"
     },
     {
+      "id": "2027-01-01-good-mct-madison-venice",
+      "kind": "good",
+      "title": "Madison and Venice get on-demand weekend rides starting January 10",
+      "body": "Madison County Transit is adding a new MCT Micro zone there. It will run Saturdays and Sundays from 8 a.m. to 4 p.m.",
+      "source": "Madison County Transit",
+      "link": "https://mct.org/january-2027-service-change",
+      "town": "",
+      "place": "Madison, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-01",
+      "more": {
+        "what": [
+          "MCT Micro is an on-demand ride service, so you ask for a ride instead of waiting for a bus on a set route. Madison and Venice are getting their own zone.",
+          "Evening service in the Edwardsville zone will also start half an hour earlier, at 6 p.m."
+        ],
+        "why": "",
+        "next": "The changes take effect Sunday, January 10. That day, the Route 1 Riverbend bus also stops serving Hartford, which moves to the Bethalto and Cottage Hills Micro zone."
+      }
+    },
+    {
       "id": "2027-01-01-handy-il-203-ramps",
       "kind": "handy",
       "title": "Illinois 203 closes at I-55/70 starting Monday",
@@ -80,21 +100,6 @@
       "place": "St. Louis, MO",
       "first": "2027-01-01",
       "last": "2027-01-01"
-    },
-    {
-      "id": "2027-01-01-handy-brickline-hike",
-      "kind": "handy",
-      "title": "Free New Year's Day walk on the Brickline Greenway",
-      "body": "A guide leads this 2-mile city walk through nature, culture and history. Register online before you go.",
-      "source": "Great Rivers Greenway",
-      "link": "https://greatriversgreenway.org/events/new-years-day-brickline-greenway-urban-hike",
-      "town": "",
-      "place": "St. Louis, MO",
-      "first": "2027-01-01",
-      "last": "2027-01-01",
-      "start": "2027-01-01T13:00",
-      "end": "2027-01-01T15:00",
-      "where": "Brickline Greenway, Market Street at 20th Street, St. Louis, MO 63103"
     },
     {
       "id": "2027-01-01-handy-three-kings",
@@ -309,18 +314,6 @@
       "last": "2027-01-01"
     },
     {
-      "id": "2026-12-31-hard-glasgow-village",
-      "kind": "hard",
-      "title": "Man charged with murder in Glasgow Village shooting",
-      "body": "The shooting was December 19 near Cameron and Estridge roads. A 20-year-old St. Louis man is being held on a $1 million cash-only bond. A charge is not a conviction.",
-      "source": "RiverBender",
-      "link": "https://riverbender.com/news/details/man-charged-in-glasgow-village-fatal-shooting-99447.cfm",
-      "town": "",
-      "place": "St. Louis County, MO",
-      "first": "2026-12-31",
-      "last": "2027-01-01"
-    },
-    {
       "id": "2026-12-31-hard-the-ville",
       "kind": "hard",
       "title": "Man shot and killed in The Ville neighborhood",
@@ -341,6 +334,18 @@
       "link": "https://www.riverbender.com/news/details/belleville-police-arrest-suspect-after-new-years-eve-shooting-99457.cfm",
       "town": "",
       "place": "Belleville, IL",
+      "first": "2027-01-01",
+      "last": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-hard-college-hill",
+      "kind": "hard",
+      "title": "One man killed, another hurt in College Hill shooting",
+      "body": "Officers were called to the 1900 block of Adelaide about 11:40 p.m. Thursday. The injured man was in stable condition, and homicide detectives are investigating.",
+      "source": "St. Louis Metropolitan Police Department",
+      "link": "https://slmpd.org/one-dead-one-injured-in-college-hill-shooting/",
+      "town": "",
+      "place": "St. Louis, MO",
       "first": "2027-01-01",
       "last": "2027-01-02"
     }

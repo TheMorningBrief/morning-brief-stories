@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:25:17-06:00",
+  "updated": "2027-01-02T05:48:09-06:00",
   "stories": [
     {
       "id": "2027-01-02-good-shiloh-first-baby",
@@ -322,6 +322,18 @@
       "last": "2027-01-06"
     },
     {
+      "id": "2027-01-02-world-riyadh-embassy",
+      "kind": "world",
+      "title": "Fire reported at U.S. Embassy in Saudi Arabia after apparent attack",
+      "body": "Witnesses heard explosions and saw smoke in Riyadh during Iranian strikes on Saturday, The Wall Street Journal reported. No one was reported hurt, and the story is still developing.",
+      "source": "The Jerusalem Post",
+      "link": "https://www.jpost.com/middle-east/article-920103",
+      "town": "",
+      "place": "Riyadh, Saudi Arabia",
+      "first": "2027-01-02",
+      "last": "2027-01-03"
+    },
+    {
       "id": "2027-01-02-world-iran-strikes",
       "kind": "world",
       "title": "U.S. and Israel launch new strikes on Iran",
@@ -356,26 +368,6 @@
       "place": "Washington, DC",
       "first": "2027-01-01",
       "last": "2027-01-02"
-    },
-    {
-      "id": "2027-01-01-world-irs-mileage-rate",
-      "kind": "world",
-      "title": "Driving for work? The IRS mileage rate is now 76.5 cents",
-      "body": "The new rate started January 1, up half a cent from July. The rate for charity driving stays at 14 cents a mile.",
-      "source": "IRS",
-      "link": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
-      "town": "",
-      "place": "Washington, DC",
-      "first": "2027-01-01",
-      "last": "2027-01-02",
-      "more": {
-        "what": [
-          "For 2027, the standard rate is 76.5 cents a mile for business driving, 22.5 cents for medical trips and 14 cents for charity work.",
-          "It covers cars, vans, pickups and panel trucks, whether they run on gas, diesel or electricity."
-        ],
-        "why": "People who drive for business can use the rate to figure a tax deduction instead of adding up what the vehicle really cost them. Using it is optional.",
-        "next": ""
-      }
     },
     {
       "id": "2027-01-01-hard-belleville-h-street",

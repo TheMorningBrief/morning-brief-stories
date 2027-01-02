@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:16:21-06:00",
+  "updated": "2027-01-02T06:41:51-06:00",
   "stories": [
     {
       "id": "2027-01-02-good-shiloh-first-baby",
@@ -334,6 +334,18 @@
       "last": "2027-01-02"
     },
     {
+      "id": "2027-01-02-world-news-conference",
+      "kind": "world",
+      "title": "President speaks about the Iran strikes at 8 a.m. Saturday",
+      "body": "The news conference is in Florida, with top military and intelligence officials, and it could start late.",
+      "source": "Watch live here (White House video)",
+      "link": "https://www.whitehouse.gov/live/",
+      "town": "",
+      "place": "Palm Beach, FL",
+      "first": "2027-01-02",
+      "last": "2027-01-02"
+    },
+    {
       "id": "2027-01-02-world-iran-strikes",
       "kind": "world",
       "title": "U.S. and Israel launch a new wave of strikes on Iran",
@@ -355,18 +367,6 @@
       "town": "",
       "place": "Pasadena, CA",
       "first": "2027-01-02",
-      "last": "2027-01-02"
-    },
-    {
-      "id": "2027-01-01-world-canada-car-tariffs",
-      "kind": "world",
-      "title": "U.S. plans to raise tariffs on Canadian cars and parts to 35%",
-      "body": "The president signed the order Thursday, up from 25%, but it gives no start date. Analysts expect higher costs for car buyers.",
-      "source": "NPR, via St. Louis Public Radio",
-      "link": "https://www.stlpr.org/npr/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
-      "town": "",
-      "place": "Washington, DC",
-      "first": "2027-01-01",
       "last": "2027-01-02"
     },
     {

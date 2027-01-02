@@ -75,14 +75,14 @@
       "town": "",
       "place": "Alton, IL",
       "first": "2027-01-04",
-      "last": "2027-01-06",
+      "last": "2027-01-17",
       "more": {
         "what": [
           "The eagles show up in late December and stay until early March, about 25 miles north of St. Louis. Good places to look are the trees and bluffs along the Mississippi and Illinois rivers, all the way to Pere Marquette.",
           "If you'd rather have a guide, two-hour shuttle tours leave from Alton on seven Saturdays, from January 9 to February 20. Tickets are $22.50 and sold online ahead of time."
         ],
         "why": "The area has one of the largest groups of wintering bald eagles in North America.",
-        "next": "The Alton Eagle Ice Festival is Saturday, January 9, from 10 a.m. to 4 p.m. at Lincoln-Douglas Square, and it's free."
+        "next": "You can meet a live bald eagle for free from 10 a.m. to 2 p.m. at the Grafton Visitor Center on January 16 and 30, and at the Alton Visitor Center on January 23."
       }
     },
     {
@@ -180,6 +180,21 @@
       "start": "2027-01-07T10:30",
       "end": "",
       "where": "Edwardsville Children's Museum, 722 Holyoake Road, Edwardsville, IL 62025"
+    },
+    {
+      "id": "2027-01-04-handy-alton-eagle-ice-festival",
+      "kind": "handy",
+      "title": "Free Alton Eagle Ice Festival is Saturday, January 9",
+      "body": "Meet a live eagle and enjoy a day of winter fun downtown. Some activities elsewhere in the area need a ticket.",
+      "source": "Great Rivers & Routes",
+      "link": "https://www.riversandroutes.com/events/alton-eagle-ice-festival-2027/",
+      "town": "",
+      "place": "Alton, IL",
+      "first": "2027-01-04",
+      "last": "2027-01-09",
+      "start": "2027-01-09T10:00",
+      "end": "2027-01-09T16:00",
+      "where": "Lincoln-Douglas Square, Broadway and Landmarks Blvd., Alton, IL 62002"
     },
     {
       "id": "2026-12-31-handy-stl-trash-catch-up",

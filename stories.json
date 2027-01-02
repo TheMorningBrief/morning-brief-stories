@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:00:56-06:00",
+  "updated": "2027-01-02T09:01:21-06:00",
   "stories": [
     {
       "id": "2027-01-02-good-shiloh-first-baby",
@@ -334,26 +334,14 @@
       "last": "2027-01-02"
     },
     {
-      "id": "2027-01-02-world-news-conference",
-      "kind": "world",
-      "title": "President speaks about the Iran strikes at 8 a.m. Saturday",
-      "body": "The news conference is in Florida, with top military and intelligence officials, and it could start late.",
-      "source": "Watch live here (White House video)",
-      "link": "https://www.whitehouse.gov/live/",
-      "town": "",
-      "place": "Palm Beach, FL",
-      "first": "2027-01-02",
-      "last": "2027-01-02"
-    },
-    {
       "id": "2027-01-02-world-iran-strikes",
       "kind": "world",
-      "title": "U.S. and Israel launch a new wave of strikes on Iran",
-      "body": "Iran answered with missiles and drones, and Israel and U.S. allies in the Gulf say they are fighting them off. The story is still developing.",
-      "source": "The Journal (Ireland)",
-      "link": "https://www.thejournal.ie/us-israel-launch-wave-of-new-strikes-on-iran-7272587-Jan2027/",
+      "title": "President speaks after new U.S. and Israeli strikes on Iran",
+      "body": "He said Saturday he had \"an absolute duty to act.\" Chuck Schumer, the incoming Senate majority leader, denounced the strikes.",
+      "source": "NPR, via St. Louis Public Radio",
+      "link": "https://www.stlpr.org/npr/2027-01-02/trump-holds-news-conference-on-renewed-attacks-on-iran",
       "town": "",
-      "place": "Iran",
+      "place": "",
       "first": "2027-01-02",
       "last": "2027-01-03"
     },

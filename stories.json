@@ -1,69 +1,41 @@
 {
-  "updated": "2027-01-01T18:42:29-06:00",
+  "updated": "2027-01-02T05:25:17-06:00",
   "stories": [
     {
-      "id": "2027-01-01-good-highland-house-of-hope",
+      "id": "2027-01-02-good-shiloh-first-baby",
       "kind": "good",
-      "title": "Highland store helps adults with disabilities find jobs",
-      "body": "Holly's House of Hope pairs a secondhand shop with an apprenticeship program. At least 15 people have gone on to placements at local spots like the YMCA.",
-      "source": "St. Louis Public Radio",
-      "link": "https://www.stlpr.org/show/st-louis-on-the-air/2026-12-24/second-hand-store-madison-county-offers-apprenticeships-adults-disabilities",
+      "title": "Our area's first baby of 2027 arrived in Shiloh",
+      "body": "She was born at 12:02 a.m. on New Year's Day at Memorial Hospital Shiloh. Hospital officials say she and her mom are doing well.",
+      "source": "KSDK, via Yahoo News",
+      "link": "https://www.yahoo.com/news/articles/st-louiss-first-2027-baby-201814827.html",
       "town": "",
-      "place": "Highland, IL",
-      "first": "2027-01-01",
-      "last": "2027-01-01"
+      "place": "Shiloh, IL",
+      "first": "2027-01-02",
+      "last": "2027-01-03"
     },
     {
-      "id": "2027-01-01-good-zoo-kingfishers",
+      "id": "2027-01-02-good-dutchtown-buildings",
       "kind": "good",
-      "title": "Two rare birds hatched at the Saint Louis Zoo now fly free",
-      "body": "The Guam kingfishers were released on a Pacific island a few weeks ago. Fewer than 150 of these birds are left in the world.",
-      "source": "Saint Louis Zoo",
-      "link": "https://stlzoo.org/news/saint-louis-zoo-birds-released-into-the-wild-on-palmyra-atoll",
+      "title": "Dutchtown has about 100 fewer vacant buildings than in 2022",
+      "body": "A neighborhood group and volunteer lawyers are helping bring them back to life. Another 23 buildings are being fixed up.",
+      "source": "St. Louis Public Radio",
+      "link": "https://www.stlpr.org/economy-business/2026-12-30/dutchtown-hundreds-vacant-buildings-neighborhood-group",
       "town": "",
       "place": "St. Louis, MO",
-      "first": "2027-01-01",
-      "last": "2027-01-01",
-      "more": {
-        "what": [
-          "The two birds, called sihek, hatched at the Zoo in 2022 and 2026. They reached Palmyra Atoll on November 14 with three others from U.S. zoos.",
-          "After two weeks getting used to the island in aviaries, the five were released on November 27 and December 1. A field team has already seen them catching their own food."
-        ],
-        "why": "Guam kingfishers were declared extinct in the wild in 1988, after a snake brought to Guam by accident wiped them out there. Fewer than 15 live in the wild today.",
-        "next": "More birds will be released each year until 20 have settled in as breeding pairs on Palmyra. The Zoo plans to keep helping."
-      }
+      "first": "2027-01-02",
+      "last": "2027-01-03"
     },
     {
-      "id": "2027-01-01-good-chesterfield-pool",
+      "id": "2027-01-02-good-scctd-flyer",
       "kind": "good",
-      "title": "Chesterfield's pool gets one more summer, then a big makeover",
-      "body": "The city pool will open for 2027 before a $34.5 million rebuild in the same spot. The new one, with a longer lazy river, is expected around Memorial Day 2029.",
-      "source": "St. Louis Public Radio",
-      "link": "https://www.stlpr.org/government-politics-issues/2026-12-31/chesterfield-pool-34-5-million-revamp",
+      "title": "On-demand rides now reach more of Mascoutah, Lebanon and Belleville",
+      "body": "The SCCTD Flyer widened its zones on January 1. New riders who sign up in the app get two free rides to use by January 31.",
+      "source": "RiverBender",
+      "link": "https://www.riverbender.com/news/details/scctd-flyer-expands-service-in-belleville-and-mascoutahlebanon-jan-1-2027-99415.cfm",
       "town": "",
-      "place": "Chesterfield, MO",
-      "first": "2027-01-01",
-      "last": "2027-01-01"
-    },
-    {
-      "id": "2027-01-01-good-mct-madison-venice",
-      "kind": "good",
-      "title": "Madison and Venice get on-demand weekend rides starting January 10",
-      "body": "Madison County Transit is adding a new MCT Micro zone there. It will run Saturdays and Sundays from 8 a.m. to 4 p.m.",
-      "source": "Madison County Transit",
-      "link": "https://mct.org/january-2027-service-change",
-      "town": "",
-      "place": "Madison, IL",
-      "first": "2027-01-01",
-      "last": "2027-01-01",
-      "more": {
-        "what": [
-          "MCT Micro is an on-demand ride service, so you ask for a ride instead of waiting for a bus on a set route. Madison and Venice are getting their own zone.",
-          "Evening service in the Edwardsville zone will also start half an hour earlier, at 6 p.m."
-        ],
-        "why": "",
-        "next": "The changes take effect Sunday, January 10. That day, the Route 1 Riverbend bus also stops serving Hartford, which moves to the Bethalto and Cottage Hills Micro zone."
-      }
+      "place": "Mascoutah, IL",
+      "first": "2027-01-02",
+      "last": "2027-01-03"
     },
     {
       "id": "2027-01-04-good-alton-bald-eagles",
@@ -84,6 +56,75 @@
         "why": "The area has one of the largest groups of wintering bald eagles in North America.",
         "next": "You can meet a live bald eagle for free from 10 a.m. to 2 p.m. at the Grafton Visitor Center on January 16 and 30, and at the Alton Visitor Center on January 23."
       }
+    },
+    {
+      "id": "2027-01-02-handy-tree-dropoff",
+      "kind": "handy",
+      "title": "Where to drop off your Christmas tree around the area",
+      "body": "This list covers parks on both sides of the river. St. Louis County sites take trees through January 17, and many St. Clair County, Illinois, sites run through January 31.",
+      "source": "St. Louis Public Radio",
+      "link": "https://www.stlpr.org/news-briefs/2026-12-28/recycle-christmas-tree-st-louis-area",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-02",
+      "last": "2027-01-15"
+    },
+    {
+      "id": "2027-01-02-handy-ameren-voucher",
+      "kind": "handy",
+      "title": "Lost power at Thanksgiving? You may qualify for $150 in groceries",
+      "body": "It is for eligible Ameren customers whose power was out more than four hours over the holiday. Check and claim it on the Schnucks website by February 1.",
+      "source": "City of Ballwin",
+      "link": "https://www.ballwin.mo.us/CivicAlerts.aspx?AID=32",
+      "town": "",
+      "place": "Ballwin, MO",
+      "first": "2027-01-02",
+      "last": "2027-01-15"
+    },
+    {
+      "id": "2027-01-02-handy-twelfth-afternoon-ball",
+      "kind": "handy",
+      "title": "Step back to the 1700s at a free ball under the Arch",
+      "body": "The Twelfth Afternoon Ball is Saturday from noon to 4 p.m. at the Gateway Arch Visitor Center.",
+      "source": "St. Louis Magazine",
+      "link": "https://www.stlmag.com/culture/top-events-in-st-louis-this-weekend/",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-02",
+      "last": "2027-01-02",
+      "start": "2027-01-02T12:00",
+      "end": "2027-01-02T16:00",
+      "where": "Gateway Arch Visitor Center, St. Louis, MO"
+    },
+    {
+      "id": "2027-01-02-handy-slam-family-sunday",
+      "kind": "handy",
+      "title": "Free Family Sunday at the Saint Louis Art Museum",
+      "body": "Make art in Sculpture Hall any time from 1 to 4 p.m. Sunday. To join the 1:30 family tour, sign up there starting at 1.",
+      "source": "Saint Louis Art Museum",
+      "link": "https://www.slam.org/event/family-sunday-1-3-2027/",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-02",
+      "last": "2027-01-03",
+      "start": "2027-01-03T13:00",
+      "end": "2027-01-03T16:00",
+      "where": "Saint Louis Art Museum, One Fine Arts Drive, St. Louis, MO 63110"
+    },
+    {
+      "id": "2027-01-02-handy-winterfest-last-day",
+      "kind": "handy",
+      "title": "Sunday is the last day to skate at Winterfest",
+      "body": "Getting in is free, and you can bring your own skates. Rentals are $15 for adults and $10 for ages 3 to 15.",
+      "source": "Gateway Arch Park Foundation",
+      "link": "https://www.archpark.org/events/winterfest",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-02",
+      "last": "2027-01-03",
+      "start": "2027-01-03T12:00",
+      "end": "2027-01-03T20:00",
+      "where": "Kiener Plaza, St. Louis, MO"
     },
     {
       "id": "2027-01-01-handy-il-203-ramps",
@@ -108,18 +149,6 @@
       "place": "Edwardsville, IL",
       "first": "2027-01-01",
       "last": "2027-01-02"
-    },
-    {
-      "id": "2027-01-01-handy-metro-holiday-service",
-      "kind": "handy",
-      "title": "MetroLink and MetroBus run holiday schedules today",
-      "body": "On New Year's Day, MetroBus follows its Sunday schedule and MetroLink follows its weekend one.",
-      "source": "Metro Transit",
-      "link": "https://www.metrostlouis.org/holiday-schedules/",
-      "town": "",
-      "place": "St. Louis, MO",
-      "first": "2027-01-01",
-      "last": "2027-01-01"
     },
     {
       "id": "2027-01-01-handy-three-kings",
@@ -233,16 +262,52 @@
       "last": "2027-01-02"
     },
     {
-      "id": "2027-01-01-score-jefferson-festus",
+      "id": "2027-01-02-score-siue-western-illinois",
       "kind": "score",
-      "title": "Jefferson 55, Festus 53",
-      "body": "Boys high school basketball, Thursday at the Central Christmas Tournament in Park Hills.",
-      "source": "MSHSAA",
-      "link": "https://www.mshsaa.org/activities/Scoreboard.aspx?alg=5&date=12312026",
+      "title": "SIUE at Western Illinois, 3:30 p.m.",
+      "body": "Men's college basketball in Macomb. SIUE won its conference opener Wednesday, 74-62 over Lindenwood.",
+      "source": "SIUE Athletics",
+      "link": "https://siuecougars.com/news/2027/1/1/mens-basketball-cougars-seeking-2-0-ovc-start-at-western-illinois-saturday.aspx",
       "town": "",
-      "place": "Park Hills, MO",
-      "first": "2027-01-01",
-      "last": "2027-01-01"
+      "place": "Macomb, IL",
+      "first": "2027-01-02",
+      "last": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-score-whitfield-belleville-east",
+      "kind": "score",
+      "title": "Whitfield vs. Belleville East, 3:15 p.m.",
+      "body": "Girls high school basketball.",
+      "source": "MSHSAA",
+      "link": "https://www.mshsaa.org/activities/Scoreboard.aspx?alg=6&date=01022027",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-02",
+      "last": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-talk-snowplow-name",
+      "kind": "talk",
+      "title": "What would you name a snowplow?",
+      "body": "St. Louis got more than 700 ideas and let people vote on 40 finalists. Eight city plows will get the winning names later this month.",
+      "source": "City of St. Louis",
+      "link": "https://www.stlouis-mo.gov/government/departments/street/news/vote-on-favorite-snowplow-names.cfm",
+      "town": "",
+      "place": "St. Louis, MO",
+      "first": "2027-01-02",
+      "last": "2027-01-03"
+    },
+    {
+      "id": "2027-01-02-talk-alton-pizza-sandwich",
+      "kind": "talk",
+      "title": "Pizza trail or sandwich trail?",
+      "body": "Alton has both through February 28, with seven pizza stops and 11 sandwich stops in the Great Alton Bite Challenge.",
+      "source": "Great Rivers & Routes",
+      "link": "https://www.riversandroutes.com/events/great-alton-bite-challenge-2/",
+      "town": "",
+      "place": "Alton, IL",
+      "first": "2027-01-02",
+      "last": "2027-01-03"
     },
     {
       "id": "2027-01-04-talk-eagle-spotting",
@@ -257,52 +322,28 @@
       "last": "2027-01-06"
     },
     {
-      "id": "2027-01-01-talk-lottery-ticket",
-      "kind": "talk",
-      "title": "What's the first thing you'd do with $781 million?",
-      "body": "A Casey's in Wood River sold the winning Mega Millions ticket for the December 8 drawing. The winner has a year to claim it.",
-      "source": "St. Louis Public Radio",
-      "link": "https://www.stlpr.org/news-briefs/2026-12-24/781m-lottery-ticket-sold-metro-east-winner-hasnt-claimed-jackpot",
+      "id": "2027-01-02-world-iran-strikes",
+      "kind": "world",
+      "title": "U.S. and Israel launch new strikes on Iran",
+      "body": "The president announced the strikes Friday, and Iran fired missiles at Israel in response. The story is still developing.",
+      "source": "NPR, via St. Louis Public Radio",
+      "link": "https://www.stlpr.org/npr/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
       "town": "",
-      "place": "Wood River, IL",
-      "first": "2027-01-01",
-      "last": "2027-01-01"
+      "place": "",
+      "first": "2027-01-02",
+      "last": "2027-01-03"
     },
     {
-      "id": "2027-01-01-talk-baseball-moment",
-      "kind": "talk",
-      "title": "What's the greatest moment in St. Louis baseball?",
-      "body": "The Missouri History Museum picked 100 of them for a free exhibit, open through September 7.",
-      "source": "RiverBender",
-      "link": "https://www.riverbender.com/news/details/missouri-history-museum-announcesst-louis-at-bat-100-moments-in-baseball-history-96731.cfm",
+      "id": "2027-01-02-world-rose-bowl-saturday",
+      "kind": "world",
+      "title": "Rose Parade and Rose Bowl both move to Saturday",
+      "body": "Storms postponed both for the first time because of weather. The parade starts at 10 a.m. our time, and Wake Forest plays Texas at 3 p.m.",
+      "source": "NPR, via St. Louis Public Radio",
+      "link": "https://www.stlpr.org/npr/2027-01-01/rose-bowl-game-postponed-as-severe-weather-pummels-southern-california",
       "town": "",
-      "place": "St. Louis, MO",
-      "first": "2027-01-01",
-      "last": "2027-01-01"
-    },
-    {
-      "id": "2027-01-01-talk-eagle-spotting",
-      "kind": "talk",
-      "title": "Ever spotted a bald eagle around here?",
-      "body": "Hundreds spend the winter near Alton and Grafton, from late December to early March.",
-      "source": "Great Rivers & Routes",
-      "link": "https://www.riversandroutes.com/things-to-do/outdoors-and-recreation/eagle-watching/",
-      "town": "",
-      "place": "Alton, IL",
-      "first": "2027-01-01",
-      "last": "2027-01-01"
-    },
-    {
-      "id": "2027-01-01-talk-electric-shuttles",
-      "kind": "talk",
-      "title": "Would you notice if your airport shuttle was electric?",
-      "body": "Lambert Airport added nine electric ones. They're quieter and can go up to 150 miles on a charge.",
-      "source": "St. Louis Public Radio",
-      "link": "https://www.stlpr.org/economy-business/2026-12-29/st-louis-lambert-airport-ev-shuttles",
-      "town": "",
-      "place": "St. Louis, MO",
-      "first": "2027-01-01",
-      "last": "2027-01-01"
+      "place": "Pasadena, CA",
+      "first": "2027-01-02",
+      "last": "2027-01-02"
     },
     {
       "id": "2027-01-01-world-canada-car-tariffs",
@@ -320,7 +361,7 @@
       "id": "2027-01-01-world-irs-mileage-rate",
       "kind": "world",
       "title": "Driving for work? The IRS mileage rate is now 76.5 cents",
-      "body": "The new rate starts today, up half a cent from July. The rate for charity driving stays at 14 cents a mile.",
+      "body": "The new rate started January 1, up half a cent from July. The rate for charity driving stays at 14 cents a mile.",
       "source": "IRS",
       "link": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
       "town": "",
@@ -335,42 +376,6 @@
         "why": "People who drive for business can use the rate to figure a tax deduction instead of adding up what the vehicle really cost them. Using it is optional.",
         "next": ""
       }
-    },
-    {
-      "id": "2026-12-31-world-rose-parade-moved",
-      "kind": "world",
-      "title": "Rose Parade moves to Saturday at 8 a.m. Pacific",
-      "body": "Heavy rain is expected in Pasadena on New Year's Day. The Rose Bowl game is still on for Friday at 5 p.m. Pacific.",
-      "source": "City of Pasadena",
-      "link": "https://www.cityofpasadena.net/city-manager/news/city-of-pasadena-and-tournament-of-roses-issue-rescheduled-rose-parade-date-and-provide-tips-for-rose-bowl-game-goers/",
-      "town": "",
-      "place": "Pasadena, CA",
-      "first": "2026-12-31",
-      "last": "2027-01-01"
-    },
-    {
-      "id": "2026-12-31-world-prisoners-home",
-      "kind": "world",
-      "title": "Russia and Ukraine free more prisoners as a New Year's truce begins",
-      "body": "Each side sent home 350 prisoners Thursday. Both now accuse the other of breaking the New Year's truce thousands of times, and those claims haven't been confirmed.",
-      "source": "ABC News (Australia)",
-      "link": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
-      "town": "",
-      "place": "",
-      "first": "2026-12-31",
-      "last": "2027-01-01"
-    },
-    {
-      "id": "2026-12-31-hard-the-ville",
-      "kind": "hard",
-      "title": "Man shot and killed in The Ville neighborhood",
-      "body": "Officers were called to the 3900 block of Garfield about 7:45 p.m. Wednesday. Homicide detectives are investigating.",
-      "source": "St. Louis Metropolitan Police Department",
-      "link": "https://slmpd.org/man-shot-killed-in-the-ville-2/",
-      "town": "",
-      "place": "St. Louis, MO",
-      "first": "2026-12-31",
-      "last": "2027-01-01"
     },
     {
       "id": "2027-01-01-hard-belleville-h-street",
@@ -399,25 +404,41 @@
   ],
   "nearby": [
     {
-      "id": "2027-01-01-good-decatur-retire",
+      "id": "2027-01-02-good-decatur-plant-shop",
       "kind": "good",
-      "title": "Decatur ranks second in the U.S. for affordable retirement",
-      "body": "U.S. News & World Report put the city near the top of its 2026-2027 list of affordable places to retire.",
+      "title": "A plant shop and lounge has opened in Decatur",
+      "body": "Free Nature sells houseplants and offers plant care, art and workshops. A college student runs it.",
       "source": "City of Decatur",
-      "link": "https://decaturil.gov/m/NewsFlash/Home/Detail/837",
+      "link": "https://decaturil.gov/m/NewsFlash/Home/Detail/835",
       "town": "",
       "place": "Decatur, IL",
-      "first": "2027-01-01",
-      "last": "2027-01-01",
+      "first": "2027-01-02",
+      "last": "2027-01-03",
       "area": "decatur",
       "more": {
         "what": [
-          "The ranking looks at quality of life, value, health care, taxes, the job market and how many older adults live in or move to a city.",
-          "Decatur is also 16th on the magazine's list of the best places to live in Illinois."
+          "The shop is at 256 W. Main Street, where Wildflour Cafe used to be. The lounge side is meant as a calm place to spend time around plants.",
+          "It is open Friday and Saturday from 9 a.m. to 8 p.m., and Sunday from noon to 5 p.m."
         ],
-        "why": "It follows another high mark: Decatur was named the best affordable place to live in the country for 2025-2026.",
-        "next": ""
+        "why": "",
+        "next": "The owner hopes to grow to six days a week."
       }
+    },
+    {
+      "id": "2027-01-02-handy-decatur-sunday-storytime",
+      "kind": "handy",
+      "title": "Free storytime Sunday at Rock Springs",
+      "body": "It's in the Children's Room at the nature center, and you don't need to register.",
+      "source": "Macon County Conservation District",
+      "link": "https://www.maconccd.org/events/sunday-storytime/2027-01-03/",
+      "town": "",
+      "place": "Decatur, IL",
+      "first": "2027-01-02",
+      "last": "2027-01-03",
+      "area": "decatur",
+      "start": "2027-01-03T14:00",
+      "end": "",
+      "where": "Rock Springs Nature Center, 3939 Nearing Lane, Decatur, IL 62521"
     },
     {
       "id": "2027-01-01-handy-decatur-saturday-stroll",

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:48:09-06:00",
+  "updated": "2027-01-02T05:52:19-06:00",
   "stories": [
     {
       "id": "2027-01-02-good-shiloh-first-baby",
@@ -323,15 +323,15 @@
     },
     {
       "id": "2027-01-02-world-riyadh-embassy",
-      "kind": "world",
-      "title": "Fire reported at U.S. Embassy in Saudi Arabia after apparent attack",
-      "body": "Witnesses heard explosions and saw smoke in Riyadh during Iranian strikes on Saturday, The Wall Street Journal reported. No one was reported hurt, and the story is still developing.",
-      "source": "The Jerusalem Post",
-      "link": "https://www.jpost.com/middle-east/article-920103",
+      "kind": "breaking",
+      "title": "Drones hit U.S. Embassy in Saudi Arabia, starting a small fire",
+      "body": "Saudi Arabia's Defense Ministry says two drones launched from Iran struck the embassy in Riyadh Saturday morning. It reported minor damage and no injuries.",
+      "source": "Arab News",
+      "link": "https://www.arabnews.com/saudi-arabia/saudi-arabia-says-us-embassy-in-riyadh-attacked-by-drones-launched-from-iran-3018571",
       "town": "",
       "place": "Riyadh, Saudi Arabia",
       "first": "2027-01-02",
-      "last": "2027-01-03"
+      "last": "2027-01-02"
     },
     {
       "id": "2027-01-02-world-iran-strikes",

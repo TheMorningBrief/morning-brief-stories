@@ -66,6 +66,26 @@
       }
     },
     {
+      "id": "2027-01-04-good-alton-bald-eagles",
+      "kind": "good",
+      "title": "Hundreds of bald eagles are spending the winter near Alton",
+      "body": "Look for them along the river road from Alton to Grafton. They stay until early March.",
+      "source": "Great Rivers & Routes",
+      "link": "https://www.riversandroutes.com/things-to-do/outdoors-and-recreation/eagle-watching/",
+      "town": "",
+      "place": "Alton, IL",
+      "first": "2027-01-04",
+      "last": "2027-01-06",
+      "more": {
+        "what": [
+          "The eagles show up in late December and stay until early March, about 25 miles north of St. Louis. Good places to look are the trees and bluffs along the Mississippi and Illinois rivers, all the way to Pere Marquette.",
+          "If you'd rather have a guide, two-hour shuttle tours leave from Alton on seven Saturdays, from January 9 to February 20. Tickets are $22.50 and sold online ahead of time."
+        ],
+        "why": "The area has one of the largest groups of wintering bald eagles in North America.",
+        "next": "The Alton Eagle Ice Festival is Saturday, January 9, from 10 a.m. to 4 p.m. at Lincoln-Douglas Square, and it's free."
+      }
+    },
+    {
       "id": "2027-01-01-handy-il-203-ramps",
       "kind": "handy",
       "title": "Illinois 203 closes at I-55/70 starting Monday",
@@ -208,6 +228,18 @@
       "place": "Park Hills, MO",
       "first": "2027-01-01",
       "last": "2027-01-01"
+    },
+    {
+      "id": "2027-01-04-talk-eagle-spotting",
+      "kind": "talk",
+      "title": "Ever spotted a bald eagle around here?",
+      "body": "Hundreds spend the winter near Alton and Grafton, from late December to early March.",
+      "source": "Great Rivers & Routes",
+      "link": "https://www.riversandroutes.com/things-to-do/outdoors-and-recreation/eagle-watching/",
+      "town": "",
+      "place": "Alton, IL",
+      "first": "2027-01-04",
+      "last": "2027-01-06"
     },
     {
       "id": "2027-01-01-talk-lottery-ticket",

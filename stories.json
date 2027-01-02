@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:52:19-06:00",
+  "updated": "2027-01-02T06:15:03-06:00",
   "stories": [
     {
       "id": "2027-01-02-good-shiloh-first-baby",
@@ -336,12 +336,12 @@
     {
       "id": "2027-01-02-world-iran-strikes",
       "kind": "world",
-      "title": "U.S. and Israel launch new strikes on Iran",
-      "body": "The president announced the strikes Friday, and Iran fired missiles at Israel in response. The story is still developing.",
-      "source": "NPR, via St. Louis Public Radio",
-      "link": "https://www.stlpr.org/npr/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+      "title": "New U.S. and Israeli strikes hit much of Iran",
+      "body": "Iran's Red Crescent says at least 27 of the country's 31 provinces were targeted, and Israel's military says it hit hundreds of targets. Iran has launched attacks in response.",
+      "source": "The Journal (Ireland)",
+      "link": "https://www.thejournal.ie/us-israel-launch-wave-of-new-strikes-on-iran-7272587-Jan2027/",
       "town": "",
-      "place": "",
+      "place": "Iran",
       "first": "2027-01-02",
       "last": "2027-01-03"
     },
